@@ -35,7 +35,7 @@ This should result in a table view with all tenants, including their platform, p
 
 The output of this command should look something like this:
 
-![](/.github/wiki-images/collie-tenant-list.png)
+![](tree/blob/develop/.github/wiki-images/collie-tenant-list.png?raw=true)
 
 ### Listing costs per tenant
 
