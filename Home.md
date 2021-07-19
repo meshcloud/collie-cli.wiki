@@ -11,10 +11,11 @@ This section explains what neutral language Collie uses, and what it stands for 
 
 | Collie Term | Azure | AWS | GCP |
 | ----------- | ----- | --- | --- |
-| Tenant      | [Subscription](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/decision-guides/subscriptions/) | [Account](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_accounts.html) | [Project](https://cloud.google.com/resource-manager/docs/creating-managing-projects) |
+| Tenants      | [Subscriptions](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/decision-guides/subscriptions/) | [Accounts](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_accounts.html) | [Projects](https://cloud.google.com/resource-manager/docs/creating-managing-projects) |
 | Tags         | [Tags](https://docs.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources?tabs=json) | [Tags](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_tagging.html) | [Labels](https://cloud.google.com/resource-manager/docs/creating-managing-labels)
 | Role Assignments | [Role Assignments](https://docs.microsoft.com/en-us/azure/role-based-access-control/overview#role-assignments) | Not supported ([#41](https://github.com/meshcloud/collie-cli/issues/41)) | [IAM policies](https://cloud.google.com/iam/docs/granting-changing-revoking-access#policy-overview)
-
+| Ancestors | [Management Groups](https://docs.microsoft.com/en-us/azure/governance/management-groups/overview) | Not supported ([#41](https://github.com/meshcloud/collie-cli/issues/41)) | [Folders](https://cloud.google.com/resource-manager/docs/creating-managing-folders)
+| Organization | [Root Scope](https://cloud.google.com/resource-manager/docs/creating-managing-organization) | Not supported ([#41](https://github.com/meshcloud/collie-cli/issues/41)) | [Organization](https://cloud.google.com/resource-manager/docs/creating-managing-organization)
 
 ### Cloud CLIs
 
