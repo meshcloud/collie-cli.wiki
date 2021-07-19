@@ -31,7 +31,11 @@ The most simple, but also very important functionality of Collie is listing all 
 collie tenant list
 ```
 
-This should result in a table view with all tenants, including their platform, platform ID, platform name, and tags. You can also change the output format (more on that below)
+This should result in a table view with all tenants, including their platform, platform ID, platform name, and tags. You can also change the output format (more on that below).
+
+The output of this command should look something like this:
+
+![](/.github/wiki-images/collie-tenant-list.png)
 
 ### Listing costs per tenant
 
