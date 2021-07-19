@@ -35,7 +35,7 @@ This should result in a table view with all tenants, including their platform, p
 
 The output of this command should look something like this:
 
-![](tree/blob/develop/.github/wiki-images/collie-tenant-list.png?raw=true)
+![](https://raw.github.com/meshcloud/collie-cli/develop/.github/wiki-images/collie-tenant-list.png)
 
 ### Listing costs per tenant
 
@@ -46,6 +46,10 @@ collie tenant costs --from 2021-01-01 --to 2021-03-31
 ```
 
 This will give you a table view with all tenants, with the costs made per month. **Tip:** when exporting this information as CSV, you will get the tags of a tenant as columns. This makes it very handy to import and analyze in a dashboard tool such as PowerBI or Google Data Studio to see the costs per tag, and answering questions such as e.g. what did I spend on development environments in the last month?
+
+An example output of this command should look something like this:
+
+![](https://raw.github.com/meshcloud/collie-cli/develop/.github/wiki-images/collie-tenant-costs.png)
 
 ### Listing IAM setup per tenant
 
@@ -63,6 +67,10 @@ It is also possible to see the inherited IAM from ancestors, such as Azure Manag
 collie tenant iam --include-ancestors
 ```
 
+An example output of this command should look something like this:
+
+![](https://raw.github.com/meshcloud/collie-cli/develop/.github/wiki-images/collie-tenant-iam.png)
+
 ### Identifying inconsistencies in the use of tags
 
 To get a better grip on the consistency of the use of tags, Collie also offers the ability to see what percentage of tags is used by all cloud tenants. You can do so by running the following command:
@@ -76,6 +84,10 @@ When curious about which tenants are missing a particular tag, it is possible to
 ```
 collie tenant analyze-tags --tags CostCenter
 ```
+
+An example output of this command should look something like this:
+
+![](https://raw.github.com/meshcloud/collie-cli/develop/.github/wiki-images/collie-tenant-analyze-tags.png)
 
 ### Changing output formats
 
