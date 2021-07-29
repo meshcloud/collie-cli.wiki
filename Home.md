@@ -83,7 +83,7 @@ collie tenant analyze-tags
 When curious about which tenants are missing a particular tag, it is possible to view more details of one or more tags. You can do so by running the following command: (in this case for the `CostCenter` tag)
 
 ```
-collie tenant analyze-tags --tags CostCenter
+collie tenant analyze-tags --details --tags CostCenter
 ```
 
 An example output of this command should look something like this:
