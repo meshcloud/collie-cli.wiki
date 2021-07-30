@@ -137,5 +137,5 @@ The release will be triggered on each push on `main`. This makes sure that `main
 - You want to release this code as a new feature release (e.g. going from `v0.2.0` to `v0.3.0`)
 
 - **Important: change the version number in `main.ts`. Branch from `develop`, open a PR, and merge it back into `develop`. This process is sadly not automated at the moment.**
-- You open a pull request that merges `develop` into `main`. You will need at least one approval by someone for this.
+- You open a pull request that merges `develop` into `main`. **Make sure to use the merge strategy 'Rebase and Merge' and NOT Squash**. You will need at least one approval from someone for this.
 - After merging the PR into `main`, a new release is created shortly after. This is all automatic. The install script also always works with the latest version, so you're done. Nice! 🎉 
